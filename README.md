@@ -43,6 +43,8 @@ That's the problem I decomposed into a robot dog: video and LiDAR reasoning, mem
 
 ### The formal version
 
+[System design and task swimlanes](docs/design/shared-world-system.md): service boundaries, models, temporal memory, sample task families, configuration, and replay acceptance cases.
+
 ![Belief-space coordination: asynchronous observations update a spatial belief; BenBen picks the inspection worth its cost, runs a bounded workflow, verifies the outcome and publishes evidence-backed state.](docs/onepagers/belief-space.webp)
 
 Every phone, robot and camera adds an observation. A Bayes filter folds it into a belief about the place. BenBen picks the look with the biggest expected payoff for its cost and risk, and closes an issue only when fresh evidence says so. A finished work order is not a verified repair.
